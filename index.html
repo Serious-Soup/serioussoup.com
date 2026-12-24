@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Up the Creek! — a co-op physics comedy on an ice floe · Serious Soup</title>
-<meta name="description" content="Up the Creek! is an online co-op physics comedy for 1–4 friends adrift on a melting ice floe. By Serious Soup, a tiny independent game studio. Wishlist it on Steam.">
+<title>Up the Creek! Online co-op ice fishing on a drifting floe. Serious Soup</title>
+<meta name="description" content="Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it. Made by Serious Soup, a tiny independent game studio. Wishlist it on Steam.">
 <link rel="canonical" href="https://serioussoup.com/">
 <meta name="theme-color" content="#0B2C4A">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -12,16 +12,16 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Serious Soup">
-<meta property="og:title" content="Up the Creek! — wishlist on Steam">
-<meta property="og:description" content="An online co-op physics comedy for 1–4 friends adrift on a melting ice floe. Paddle not included.">
+<meta property="og:title" content="Up the Creek! Wishlist it on Steam">
+<meta property="og:description" content="Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it.">
 <meta property="og:url" content="https://serioussoup.com/">
 <meta property="og:image" content="https://serioussoup.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/img/keyart-1920.webp" imagesrcset="/img/keyart-1280.webp 1280w, /img/keyart-1920.webp 1920w, /img/keyart-2880.webp 2880w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
-<link rel="preload" as="image" href="/img/keyart-tall-1125.webp" imagesrcset="/img/keyart-tall-750.webp 750w, /img/keyart-tall-1125.webp 1125w, /img/keyart-tall-1500.webp 1500w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="/img/keyart-selfie-1920.webp" imagesrcset="/img/keyart-selfie-1280.webp 1280w, /img/keyart-selfie-1920.webp 1920w, /img/keyart-selfie-2464.webp 2464w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="/img/keyart-vertical-1125.webp" imagesrcset="/img/keyart-vertical-750.webp 750w, /img/keyart-vertical-1125.webp 1125w, /img/keyart-vertical-1496.webp 1496w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
 <style>
 @font-face{font-family:"Unbounded";src:url("/fonts/unbounded-800.woff2") format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:"Unbounded";src:url("/fonts/unbounded-500.woff2") format("woff2");font-weight:500;font-display:swap}
@@ -85,19 +85,20 @@ h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
 .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
 .brand .mark{width:38px;height:38px}
 .brand .word{height:16px;width:auto}
-.brand .presents{font:italic 400 17px/1 var(--serif);font-variation-settings:"opsz" 14;color:var(--ink);margin-left:-2px}
+.brand .presents{display:none;font:italic 400 17px/1 var(--serif);font-variation-settings:"opsz" 14;color:var(--snow);margin-left:-2px}
 .top nav ul{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0}
-.top nav a{display:block;padding:12px 2px;font:500 12px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--deep);text-decoration:none;transition:color .2s}
-.top nav a:hover{color:var(--bobber)}
+.top nav a{display:block;padding:12px 2px;font:500 12px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--snow);text-decoration:none;transition:color .2s}
+.top nav a:hover{color:var(--yellow)}
 
 /* ── hero: the poster ────────────────────────────────────────── */
 .hero{display:flex;flex-direction:column;min-height:100svh;background:var(--deep)}
-.hero__stage{position:relative;flex:1 1 auto;min-height:clamp(360px,58vh,980px);isolation:isolate;overflow:hidden}
+.hero__stage{position:relative;flex:1 1 auto;min-height:clamp(360px,58vh,980px);isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
 .hero__art{position:absolute;inset:0;z-index:-1}
-.hero__art img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
-.hero__stage::after{content:"";position:absolute;inset:auto 0 0 0;height:22%;z-index:-1;background:linear-gradient(180deg,rgba(11,44,74,0),var(--deep))}
-.hero h1{padding:clamp(84px,11vh,120px) var(--gutter) 0;text-align:center}
-.hero__logo{width:min(660px,62vw);margin:0 auto;filter:drop-shadow(0 12px 18px rgba(6,26,44,.3));animation:settle 1.6s var(--ease-out) both}
+.hero__art img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hero__stage::before{content:"";position:absolute;inset:0 0 auto 0;height:130px;z-index:-1;background:linear-gradient(180deg,rgba(11,26,54,.72),rgba(11,26,54,0))}
+.hero__stage::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;z-index:-1;background:linear-gradient(180deg,rgba(11,44,74,0),var(--deep))}
+.hero h1{padding:0 var(--gutter) 14px;text-align:center}
+.hero__logo{width:min(560px,52vw);margin:0 auto;filter:drop-shadow(0 10px 16px rgba(6,26,44,.5));animation:settle 1.6s var(--ease-out) both}
 @keyframes settle{0%{transform:translateY(-26px) rotate(-2deg)}55%{transform:translateY(5px) rotate(.6deg)}100%{transform:none}}
 .hero__cta{position:relative;padding:4px var(--gutter) clamp(28px,5vh,52px);text-align:center;background:var(--deep)}
 .hero__slogan{margin:0 auto 22px;max-width:30ch;font:800 clamp(19px,2.3vw,28px)/1.2 var(--display);letter-spacing:-.01em;color:var(--snow)}
@@ -197,10 +198,9 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
 @media (max-width:640px){
   body{font-size:17px}
   .top .wrap{height:64px}
-  .brand .word,.brand .presents{display:none}
+  .brand .word,.brand .presents{display:none;display:none}
   .top nav a{font-size:11px;letter-spacing:.12em}
   .hero__logo{width:86vw}
-  .hero h1{padding-top:72px}
   .steam--lg{min-height:72px;padding:12px 28px 12px 16px}
   .steam--lg svg{width:44px;height:44px}
   .steam--lg .steam__big{font-size:30px}
@@ -240,8 +240,8 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
       "@type": "VideoGame",
       "name": "Up the Creek!",
       "url": "https://store.steampowered.com/app/5595130/Up_the_Creek/",
-      "image": "https://serioussoup.com/img/keyart-1920.webp",
-      "description": "An online co-op physics comedy for 1–4 friends adrift on a melting ice floe.",
+      "image": "https://serioussoup.com/img/keyart-selfie-1920.webp",
+      "description": "Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it.",
       "genre": ["Co-op", "Physics", "Comedy"],
       "gamePlatform": "PC",
       "operatingSystem": "Windows",
@@ -265,8 +265,8 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#studio" aria-label="Serious Soup presents">
-      <img class="mark" src="/img/mark.svg" alt="" width="38" height="38">
-      <img class="word" src="/img/wordmark.svg" alt="" width="99" height="16">
+      <img class="mark" src="/img/mark-on-dark.svg" alt="" width="38" height="38">
+      <img class="word" src="/img/wordmark-on-dark.svg" alt="" width="99" height="16">
       <span class="presents" aria-hidden="true">presents</span>
     </a>
     <nav aria-label="Main">
@@ -283,15 +283,15 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
   <section class="hero" aria-label="Up the Creek!">
     <div class="hero__stage">
       <picture class="hero__art">
-        <source media="(max-aspect-ratio: 4/5)" srcset="/img/keyart-tall-750.webp 750w, /img/keyart-tall-1125.webp 1125w, /img/keyart-tall-1500.webp 1500w" sizes="100vw">
-        <img src="/img/keyart-1920.webp" srcset="/img/keyart-1280.webp 1280w, /img/keyart-1920.webp 1920w, /img/keyart-2880.webp 2880w" sizes="100vw"
-             alt="Four fishermen bob up to their chins in icy water next to a fishing bobber, while a penguin in a red scarf fishes from their drifting ice floe and a lone paddle floats away."
-             width="2880" height="1620" fetchpriority="high">
+        <source media="(max-aspect-ratio: 4/5)" srcset="/img/keyart-vertical-750.webp 750w, /img/keyart-vertical-1125.webp 1125w, /img/keyart-vertical-1496.webp 1496w" sizes="100vw">
+        <img src="/img/keyart-selfie-1920.webp" srcset="/img/keyart-selfie-1280.webp 1280w, /img/keyart-selfie-1920.webp 1920w, /img/keyart-selfie-2464.webp 2464w" sizes="100vw"
+             alt="Three fishermen grin for a selfie on the ice while a giant pike with a crown rises behind them. The fourth has noticed."
+             width="2464" height="1412" fetchpriority="high">
       </picture>
       <h1><img class="hero__logo" src="/img/up-the-creek-logo-1200.webp" srcset="/img/up-the-creek-logo-600.webp 600w, /img/up-the-creek-logo-1200.webp 1200w, /img/up-the-creek-logo-1800.webp 1800w" sizes="(max-width:640px) 86vw, 660px" alt="Up the Creek!" width="1800" height="469"></h1>
     </div>
     <div class="hero__cta">
-      <p class="hero__slogan">Four guys. One ice floe. Not a single paddle.</p>
+      <p class="hero__slogan">This ice floe is your boat, and it has no steering wheel.</p>
       <a class="steam steam--lg" href="https://store.steampowered.com/app/5595130/Up_the_Creek/?utm_source=serioussoup.com&amp;utm_medium=website&amp;utm_campaign=coming_soon&amp;utm_content=hero">
         <svg aria-hidden="true"><use href="#steam-logo"/></svg><span class="steam__r" aria-hidden="true">®</span>
         <span class="steam__label"><span class="steam__small">Wishlist on</span><span class="steam__big">Steam</span></span>
@@ -306,8 +306,8 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
 
   <section class="about" id="game" aria-labelledby="about-title">
     <div class="wrap">
-      <h2 id="about-title">A co-op physics comedy on a <em>melting</em> ice&nbsp;floe.</h2>
-      <p>Up to four friends, one floe and no paddle. Drill holes, fish with your own clumsy hands, keep the floe level and haul frozen buddies out of the water. Then ride the van home and spend the catch on upgrades.</p>
+      <h2 id="about-title">You came to fish. The shore <em>drifted&nbsp;off.</em></h2>
+      <p>Up the Creek! is an online co-op game for up to four friends. Drill holes, haul out pike, and grab your friend by the jacket when a big one drags him to the edge. If he falls in, he comes out as an ice cube: hook him, pull him back and thaw him by the burner. In the last bay lives a pike with a crown. Nobody has caught her in a hundred years.</p>
     </div>
   </section>
 
@@ -324,29 +324,32 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
     </div>
     <div class="line" tabindex="0" aria-label="Screenshots, scroll sideways">
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-camp-960.webp" srcset="/img/shot-camp-960.webp 960w, /img/shot-camp-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="Three fishermen in earflaps, a raincoat and a blue beanie stand around a camp stove on the ice floe." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Earflaps, Raincoat and Blue Beanie set up camp on the floe.</figcaption></div></figure>
+        <img src="/img/shot-fight-960.webp" srcset="/img/shot-fight-960.webp 960w, /img/shot-fight-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="A big pike pulls a fisherman off the floe while a friend holds on to him." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>The pike pulls. Your friend holds on to your jacket.</figcaption></div></figure>
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-catch-960.webp" srcset="/img/shot-catch-960.webp 960w, /img/shot-catch-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="A fisherman in earflaps holds up a striped perch next to a fresh ice hole and a sled." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Fish on the ice! Grab it with your own clumsy hands.</figcaption></div></figure>
+        <img src="/img/shot-ice-960.webp" srcset="/img/shot-ice-960.webp 960w, /img/shot-ice-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="First-person view: gloved hands haul in a friend frozen inside a block of ice." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>He fell in and froze solid. Haul him to the burner.</figcaption></div></figure>
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-frozen-960.webp" srcset="/img/shot-frozen-960.webp 960w, /img/shot-frozen-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="First-person view: gloved hands drag a friend frozen inside a block of ice." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Blue Beanie froze solid. Drag the ice block to the fire.</figcaption></div></figure>
+        <img src="/img/shot-crane-960.webp" srcset="/img/shot-crane-960.webp 960w, /img/shot-crane-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="The crane ship at its berth by the ice." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>The crane. You can't see much from the cabin.</figcaption></div></figure>
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-van-960.webp" srcset="/img/shot-van-960.webp 960w, /img/shot-van-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="An old boxy van parked in a snowy village at pink dusk, smoke rising from the chimneys." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Every evening the old van drives you home.</figcaption></div></figure>
+        <img src="/img/shot-hook-960.webp" srcset="/img/shot-hook-960.webp 960w, /img/shot-hook-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="A fisherman hooks a fridge that floats past the floe." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>A fridge floated by. Now it's yours.</figcaption></div></figure>
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-racks-960.webp" srcset="/img/shot-racks-960.webp 960w, /img/shot-racks-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="A village square with drying racks of fish, bunting flags and a fisherman waving." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Back in the village, the catch goes up on the racks.</figcaption></div></figure>
+        <img src="/img/shot-wave-960.webp" srcset="/img/shot-wave-960.webp 960w, /img/shot-wave-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="A wave comes up behind the fishermen on the floe." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>Hold on to something.</figcaption></div></figure>
       <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
-        <img src="/img/shot-fireworks-960.webp" srcset="/img/shot-fireworks-960.webp 960w, /img/shot-fireworks-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="Fireworks burst over the snowy village at night." width="1600" height="900" loading="lazy" decoding="async">
-        <figcaption>Some evenings end with fireworks.</figcaption></div></figure>
+        <img src="/img/shot-village-960.webp" srcset="/img/shot-village-960.webp 960w, /img/shot-village-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="The snowy fishing village at night with lit windows." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>Home for the night.</figcaption></div></figure>
+      <figure class="postcard"><span class="bob" aria-hidden="true"></span><div class="postcard__paper">
+        <img src="/img/shot-fire-960.webp" srcset="/img/shot-fire-960.webp 960w, /img/shot-fire-1600.webp 1600w" sizes="(max-width:640px) 268px, 520px" alt="Fishermen by a campfire at sunset, with a seal and a penguin." width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>Everyone's back. So is the seal that stole your fish.</figcaption></div></figure>
     </div>
   </section>
 
   <section class="wish" id="wishlist" aria-labelledby="wish-title">
     <div class="wish__art" aria-hidden="true">
-      <img src="/img/shot-van-1600.webp" srcset="/img/shot-van-960.webp 960w, /img/shot-van-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
+      <img src="/img/shot-village-1600.webp" srcset="/img/shot-village-960.webp 960w, /img/shot-village-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="wrap">
       <h2 id="wish-title">Put it on your wishlist.</h2>
@@ -367,7 +370,7 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
       <div>
         <h2 id="studio-title">The studio</h2>
         <p>Serious Soup is a tiny independent game studio, founded in 2026.</p>
-        <p>The name comes from a bit of Slavic slang: to do something “with a serious soup” means to do it with a dead-serious face — the word for cabbage soup doubles as “face”. So: serious soup. We make nonsense, and we make it with a perfectly straight one.</p>
+        <p>The name comes from a bit of Slavic slang: to do something “with a serious soup” means to do it with a dead-serious face, because the word for cabbage soup also means “face”. So: serious soup. We make nonsense, and we make it with a perfectly straight one.</p>
         <p class="motto">Purveyors of fine nonsense<span>.</span></p>
       </div>
     </div>
@@ -391,7 +394,7 @@ footer .legal{margin-top:24px;padding-top:20px;border-top:1px solid rgba(242,235
           <div>
             <dt>Press kit</dt>
             <dd><a class="mail" href="/press/">serioussoup.com/press</a>
-            <p class="note">Logos, key art, screenshots and a fact sheet.</p></dd>
+            <p class="note">Trailer, clips, screenshots, art, logos and facts.</p></dd>
           </div>
         </dl>
       </div>

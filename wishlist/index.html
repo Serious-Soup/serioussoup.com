@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Up the Creek! — wishlist on Steam</title>
-<meta name="description" content="Up the Creek! is an online co-op physics comedy for 1–4 friends adrift on a melting ice floe. Wishlist it on Steam.">
+<title>Up the Creek! Wishlist it on Steam</title>
+<meta name="description" content="Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it. Wishlist it on Steam.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://serioussoup.com/wishlist/">
 <meta name="theme-color" content="#0B2C4A">
@@ -13,16 +13,16 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Serious Soup">
-<meta property="og:title" content="Up the Creek! — wishlist on Steam">
-<meta property="og:description" content="An online co-op physics comedy for 1–4 friends adrift on a melting ice floe. Paddle not included.">
+<meta property="og:title" content="Up the Creek! Wishlist it on Steam">
+<meta property="og:description" content="Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it.">
 <meta property="og:url" content="https://serioussoup.com/wishlist/">
 <meta property="og:image" content="https://serioussoup.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../img/keyart-tall-750.webp" imagesrcset="../img/keyart-tall-750.webp 750w, ../img/keyart-tall-1125.webp 1125w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
-<link rel="preload" as="image" href="../img/keyart-1280.webp" imagesrcset="../img/keyart-1280.webp 1280w, ../img/keyart-1920.webp 1920w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="../img/keyart-vertical-750.webp" imagesrcset="../img/keyart-vertical-750.webp 750w, ../img/keyart-vertical-1125.webp 1125w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="../img/keyart-selfie-1280.webp" imagesrcset="../img/keyart-selfie-1280.webp 1280w, ../img/keyart-selfie-1920.webp 1920w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
 <style>
 @font-face{font-family:"Unbounded";src:url("../fonts/unbounded-800.woff2") format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:"Unbounded";src:url("../fonts/unbounded-500.woff2") format("woff2");font-weight:500;font-display:swap}
@@ -66,12 +66,12 @@ img{display:block;max-width:100%;height:auto}
 
 /* first screen: art, logo, one button */
 .hero{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--deep)}
-.hero__stage{position:relative;flex:1 1 auto;min-height:clamp(250px,44vh,900px);isolation:isolate;overflow:hidden}
+.hero__stage{position:relative;flex:1 1 auto;min-height:clamp(250px,44vh,900px);isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
 .hero__art{position:absolute;inset:0;z-index:-1}
-.hero__art img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
-.hero__stage::after{content:"";position:absolute;inset:auto 0 0 0;height:24%;z-index:-1;background:linear-gradient(180deg,rgba(11,44,74,0),var(--deep))}
-.hero h1{margin:0;padding:max(22px,env(safe-area-inset-top)) var(--gutter) 0;text-align:center}
-.hero__logo{width:min(560px,80vw);margin:0 auto;filter:drop-shadow(0 12px 18px rgba(6,26,44,.3));animation:settle 1.4s var(--ease-out) both}
+.hero__art img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero__stage::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;z-index:-1;background:linear-gradient(180deg,rgba(11,44,74,0),var(--deep))}
+.hero h1{margin:0;padding:0 var(--gutter) 12px;text-align:center}
+.hero__logo{width:min(560px,80vw);margin:0 auto;filter:drop-shadow(0 10px 16px rgba(6,26,44,.5));animation:settle 1.4s var(--ease-out) both}
 @keyframes settle{0%{transform:translateY(-22px) rotate(-2deg)}55%{transform:translateY(4px) rotate(.6deg)}100%{transform:none}}
 .hero__cta{padding:2px var(--gutter) max(24px,env(safe-area-inset-bottom));text-align:center;background:var(--deep)}
 .slogan{margin:0 auto 18px;max-width:22ch;font:800 clamp(20px,5.4vw,30px)/1.18 var(--display);letter-spacing:-.01em;text-wrap:balance}
@@ -94,7 +94,6 @@ footer a{color:var(--steam-text)}
 @media (min-width:720px){
   .shots{grid-template-columns:repeat(3,1fr);gap:20px;padding-top:44px}
   .hero__stage{min-height:clamp(360px,56vh,980px)}
-  .hero h1{padding-top:clamp(48px,8vh,96px)}
   .slogan{max-width:30ch}
   .hint{max-width:none}
 }
@@ -122,15 +121,15 @@ footer a{color:var(--steam-text)}
   <section class="hero" aria-label="Up the Creek!">
     <div class="hero__stage">
       <picture class="hero__art">
-        <source media="(max-aspect-ratio: 4/5)" srcset="../img/keyart-tall-750.webp 750w, ../img/keyart-tall-1125.webp 1125w" sizes="100vw">
-        <img src="../img/keyart-1280.webp" srcset="../img/keyart-1280.webp 1280w, ../img/keyart-1920.webp 1920w" sizes="100vw"
-             alt="Four fishermen bob up to their chins in icy water next to a fishing bobber, while a penguin in a red scarf fishes from their drifting ice floe and a lone paddle floats away."
-             width="1920" height="1080" fetchpriority="high">
+        <source media="(max-aspect-ratio: 4/5)" srcset="../img/keyart-vertical-750.webp 750w, ../img/keyart-vertical-1125.webp 1125w" sizes="100vw">
+        <img src="../img/keyart-selfie-1280.webp" srcset="../img/keyart-selfie-1280.webp 1280w, ../img/keyart-selfie-1920.webp 1920w" sizes="100vw"
+             alt="Three fishermen grin for a selfie on the ice while a giant pike with a crown rises behind them. The fourth has noticed."
+             width="1920" height="1100" fetchpriority="high">
       </picture>
       <h1><img class="hero__logo" src="../img/up-the-creek-logo-600.webp" srcset="../img/up-the-creek-logo-600.webp 600w, ../img/up-the-creek-logo-1200.webp 1200w" sizes="(max-width:700px) 80vw, 560px" alt="Up the Creek!" width="1200" height="313"></h1>
     </div>
     <div class="hero__cta">
-      <p class="slogan">Four guys. One ice floe. Not a single paddle.</p>
+      <p class="slogan">This ice floe is your boat, and it has no steering wheel.</p>
       <a class="steam" data-steam href="https://store.steampowered.com/app/5595130/Up_the_Creek/?utm_source=serioussoup.com&amp;utm_medium=website&amp;utm_campaign=coming_soon&amp;utm_content=wishlist_page">
         <svg aria-hidden="true"><use href="#steam-logo"/></svg><span class="steam__r" aria-hidden="true">®</span>
         <span class="steam__label"><span class="steam__small">Wishlist on</span><span class="steam__big">Steam</span></span>
@@ -145,13 +144,13 @@ footer a{color:var(--steam-text)}
   </section>
 
   <section class="shots" aria-label="Screenshots">
-    <img src="../img/shot-frozen-960.webp" alt="First-person view: gloved hands drag a friend frozen inside a block of ice." width="960" height="540" loading="lazy" decoding="async">
-    <img src="../img/shot-catch-960.webp" alt="A fisherman in earflaps holds up a striped perch next to a fresh ice hole and a sled." width="960" height="540" loading="lazy" decoding="async">
-    <img src="../img/shot-camp-960.webp" alt="Three fishermen in earflaps, a raincoat and a blue beanie stand around a camp stove on the ice floe." width="960" height="540" loading="lazy" decoding="async">
+    <img src="../img/shot-fight-960.webp" alt="A big pike pulls a fisherman off the floe while a friend holds on to him." width="960" height="540" loading="lazy" decoding="async">
+    <img src="../img/shot-ice-960.webp" alt="First-person view: gloved hands haul in a friend frozen inside a block of ice." width="960" height="540" loading="lazy" decoding="async">
+    <img src="../img/shot-fire-960.webp" alt="Fishermen by a campfire at sunset, with a seal and a penguin." width="960" height="540" loading="lazy" decoding="async">
   </section>
 
   <section class="again" aria-labelledby="again-title">
-    <h2 id="again-title">A co-op physics comedy on a melting ice&nbsp;floe.</h2>
+    <h2 id="again-title">Online co-op ice fishing for up to four friends.</h2>
     <a class="steam" data-steam href="https://store.steampowered.com/app/5595130/Up_the_Creek/?utm_source=serioussoup.com&amp;utm_medium=website&amp;utm_campaign=coming_soon&amp;utm_content=wishlist_page">
       <svg aria-hidden="true"><use href="#steam-logo"/></svg><span class="steam__r" aria-hidden="true">®</span>
       <span class="steam__label"><span class="steam__small">Wishlist on</span><span class="steam__big">Steam</span></span>

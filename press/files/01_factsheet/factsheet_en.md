@@ -1,49 +1,53 @@
-# Up the Creek! — Fact Sheet
+# Up the Creek! fact sheet
 
-**Four guys. One ice floe. Not a single paddle.**
+## Facts
 
-| | |
-|---|---|
-| Developer | Serious Soup |
-| Release | Coming soon |
-| Platform | PC (Windows), Steam |
-| Players | 1–4, online co-op, playable solo |
-| Languages | English, Russian, Ukrainian |
-| Steam | https://store.steampowered.com/app/5595130/ |
-| Website | https://serioussoup.com |
-| Press contact | press@serioussoup.com |
-| Discord | https://discord.gg/Uz6UcmeefG |
-| YouTube, TikTok, Instagram | @upthecreekgame |
+- Developer and publisher: Serious Soup
+- Platform: PC (Windows), Steam
+- Players: 1–4, online co-op
+- Demo: 1 February 2027, on Steam
+- Full release: Coming soon, no date yet
+- Price: Not announced yet
+- Game languages: English, Russian, Ukrainian
+- Genre: Co-op, physics, comedy
+- Steam: https://store.steampowered.com/app/5595130/Up_the_Creek/
+- Website: https://serioussoup.com
+- Discord: https://discord.gg/Uz6UcmeefG
+- YouTube, TikTok, Instagram: @upthecreekgame
+- Press contact: press@serioussoup.com
 
 ## In one line
 
-Online co-op physics comedy for 1–4 friends. Go ice fishing on a floe that drifts, tilts and cracks.
+Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it.
 
-## Description
+## In one paragraph
 
-After one banya too many, a crew of ice fishermen sets off north on a floe after the legendary Tsar-Pike — a fish nobody has landed in a hundred years. The floe is melting. The current only goes one way.
-
-Up the Creek! is an online co-op physics comedy for 1–4 players. Everything is done in first person with your own two hands: drill, cast, haul, grab, throw, slap.
+This morning the four of you drove out to go fishing. Now the shore is drifting away, and the ice floe under your boots is your boat. Drill a hole, drop a line and wait. When a big pike drags your friend across the ice, grab him by the jacket. If he falls in, he comes out as an ice cube: hook him, haul him back and thaw him by the burner. Between bites you load crates with a crane you can't see out of, throw snowballs, reel in whatever floats by and put a sauna on the floe. There are five bays. In the last one lives a pike with a crown, and in a hundred years nobody has caught her.
 
 ## Features
 
-- Online co-op for 2–4 friends; playable solo
-- Physics hands: anything you hold can be dropped, thrown or handed to a friend
-- Keep the floe level: everyone on one edge means everyone in the water
-- Rescue or sabotage: pull a friend out of the water, or help them in
-- A saved season: five bays, a shared pot, upgrades, and the Tsar-Pike at the far end
-- Evenings in the village: the "Bukhanka" van, the drying racks, the workshop, the banya
+- Online co-op for 1–4 players, with voice chat in the game
+- Anything you hold can be dropped, thrown or shoved at a friend
+- Friends freeze solid in the water and have to be hooked, hauled out and thawed
+- Waves, cracks in the ice and a seal that steals the catch
+- Your season is saved: catch, upgrades and the bays you've opened
 
-## AI disclosure (same text as on Steam)
+## What you can do with these files
+
+- Stream the game, record it, upload videos and earn money from them: ads, sponsors, memberships, donations.
+- Cut, crop and put your own text on anything from this page, in videos, thumbnails, articles and posts.
+- Upload the trailer to your own channel or site.
+
+You don't need to ask first. A link to the Steam page helps us a lot. Two things we ask: don't sell these files on their own, and don't present your channel or page as our official one.
+
+There are no licensed songs in the game or in the trailer. The trailer music was made for the game with AI tools. If a platform flags it anyway, send the link to press@serioussoup.com.
+
+Want to play before the demo is out? Write to press@serioussoup.com with a link to your channel or site.
+
+## Studio
+
+Serious Soup is a tiny independent game studio, founded in 2026.
+
+## AI disclosure
 
 Some of the game's art, 3D models, voices, music, text and translations were made with generative AI tools, then selected and reviewed by the developer. Nothing is AI-generated while you play.
-
-## For creators
-
-Want to play before release? Write to press@serioussoup.com with a link to your channel.
-
-You are welcome to stream and upload videos of Up the Creek! and to earn money from them.
-
-## About Serious Soup
-
-Purveyors of fine nonsense.
