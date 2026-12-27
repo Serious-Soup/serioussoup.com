@@ -5,7 +5,7 @@
 - Developer and publisher: Serious Soup
 - Platform: PC (Windows), Steam
 - Players: 1–4, online co-op
-- Demo: 1 February 2027, on Steam
+- Demo: 21 January 2027, on Steam
 - Full release: Coming soon, no date yet
 - Price: Not announced yet
 - Game languages: English, Russian, Ukrainian
@@ -18,11 +18,11 @@
 
 ## In one line
 
-Online co-op ice fishing for up to four friends, on an ice floe that is drifting away with all of you on it.
+Online co-op ice fishing for up to four friends, on an ice raft that is drifting away with all of you on it.
 
 ## In one paragraph
 
-This morning the four of you drove out to go fishing. Now the shore is drifting away, and the ice floe under your boots is your boat. Drill a hole, drop a line and wait. When a big pike drags your friend across the ice, grab him by the jacket. If he falls in, he comes out as an ice cube: hook him, haul him back and thaw him by the burner. Between bites you load crates with a crane you can't see out of, throw snowballs, reel in whatever floats by and put a sauna on the floe. There are five bays. In the last one lives a pike with a crown, and in a hundred years nobody has caught her.
+This morning the four of you drove out to go fishing. Now the shore is drifting away, and the ice raft under your boots is your boat. Drill a hole, drop a line and wait. When a big pike drags your friend across the ice, grab him by the jacket. If he falls in, he comes out as an ice cube: hook him, haul him back and thaw him by the burner. While nothing is biting, you load crates with a crane you can't see out of, throw snowballs, reel in whatever floats by and put a sauna on the ice raft. There are five bays. In the last one lives a pike with a crown, and in a hundred years nobody has caught her.
 
 ## Features
 
